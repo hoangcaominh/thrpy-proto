@@ -20,6 +20,7 @@ enum Shot {
 enum Mode {
     MODE_STANDARD = 0;
     MODE_CHALLENGE = 1;
+    MODE_SPELL_PRACTICE = 3;
 }
 
 message ReplayData {
@@ -32,6 +33,7 @@ message ReplayData {
     string name = 7;
     float slowdown = 8;
     Mode mode = 9;
+    uint32 spell_card_id = 10;
     repeated StageData stages = 100;
 }
 
