@@ -18,19 +18,19 @@ import "th20.proto";
 
 message ParseResult {
     oneof result {
-        thrpy.th06.ReplayData res06 = 101;
-        thrpy.th07.ReplayData res07 = 102;
-        thrpy.th08.ReplayData res08 = 103;
-        thrpy.th10.ReplayData res10 = 104;
-        thrpy.th11.ReplayData res11 = 105;
-        thrpy.th12.ReplayData res12 = 106;
-        thrpy.th128.ReplayData res128 = 107;
-        thrpy.th13.ReplayData res13 = 108;
-        thrpy.th14.ReplayData res14 = 109;
-        thrpy.th15.ReplayData res15 = 110;
-        thrpy.th16.ReplayData res16 = 111;
-        thrpy.th17.ReplayData res17 = 112;
-        thrpy.th18.ReplayData res18 = 113;
-        thrpy.th20.ReplayData res20 = 114;
+        thrpy.th06.ReplayData result06 = 101;
+        thrpy.th07.ReplayData result07 = 102;
+        thrpy.th08.ReplayData result08 = 103;
+        thrpy.th10.ReplayData result10 = 104;
+        thrpy.th11.ReplayData result11 = 105;
+        thrpy.th12.ReplayData result12 = 106;
+        thrpy.th128.ReplayData result128 = 107;
+        thrpy.th13.ReplayData result13 = 108;
+        thrpy.th14.ReplayData result14 = 109;
+        thrpy.th15.ReplayData result15 = 110;
+        thrpy.th16.ReplayData result16 = 111;
+        thrpy.th17.ReplayData result17 = 112;
+        thrpy.th18.ReplayData result18 = 113;
+        thrpy.th20.ReplayData result20 = 114;
     }
 }
