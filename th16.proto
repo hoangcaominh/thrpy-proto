@@ -1,5 +1,5 @@
 edition = "2023";
-package th16;
+package thrpy.th16;
 
 import "thdef.proto";
 import "google/protobuf/timestamp.proto";

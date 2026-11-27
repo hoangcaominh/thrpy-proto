@@ -1,5 +1,5 @@
 edition = "2023";
-package th06;
+package thrpy.th06;
 
 import "thdef.proto";
 
