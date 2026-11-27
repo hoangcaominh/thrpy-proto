@@ -1,0 +1,36 @@
+edition = "2023";
+package thrpy;
+
+import "th06.proto";
+import "th07.proto";
+import "th08.proto";
+import "th10.proto";
+import "th11.proto";
+import "th12.proto";
+import "th128.proto";
+import "th13.proto";
+import "th14.proto";
+import "th15.proto";
+import "th16.proto";
+import "th17.proto";
+import "th18.proto";
+import "th20.proto";
+
+message ParseResult {
+    oneof result {
+        thrpy.th06.ReplayData res06 = 101;
+        thrpy.th07.ReplayData res07 = 102;
+        thrpy.th08.ReplayData res08 = 103;
+        thrpy.th10.ReplayData res10 = 104;
+        thrpy.th11.ReplayData res11 = 105;
+        thrpy.th12.ReplayData res12 = 106;
+        thrpy.th128.ReplayData res128 = 107;
+        thrpy.th13.ReplayData res13 = 108;
+        thrpy.th14.ReplayData res14 = 109;
+        thrpy.th15.ReplayData res15 = 110;
+        thrpy.th16.ReplayData res16 = 111;
+        thrpy.th17.ReplayData res17 = 112;
+        thrpy.th18.ReplayData res18 = 113;
+        thrpy.th20.ReplayData res20 = 114;
+    }
+}
