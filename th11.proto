@@ -5,12 +5,12 @@ import "thdef.proto";
 import "google/protobuf/timestamp.proto";
 
 enum Shot {
-    REIMUA = 0;
-    REIMUB = 1;
-    REIMUC = 2;
-    MARISAA = 3;
-    MARISAB = 4;
-    MARISAC = 5;
+    REIMU_A = 0;
+    REIMU_B = 1;
+    REIMU_C = 2;
+    MARISA_A = 3;
+    MARISA_B = 4;
+    MARISA_C = 5;
 }
 
 message ReplayData {

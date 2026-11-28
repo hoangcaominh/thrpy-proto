@@ -11,10 +11,10 @@ enum Version {
 }
 
 enum Shot {
-    REIMUA = 0;
-    REIMUB = 1;
-    MARISAA = 2;
-    MARISAB = 3;
+    REIMU_A = 0;
+    REIMU_B = 1;
+    MARISA_A = 2;
+    MARISA_B = 3;
 }
 
 enum Mode {

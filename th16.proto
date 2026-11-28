@@ -5,25 +5,25 @@ import "thdef.proto";
 import "google/protobuf/timestamp.proto";
 
 enum Shot {
-    REIMUSPRING = 0;
-    REIMUSUMMER = 1;
-    REIMUAUTUMN = 2;
-    REIMUWINTER = 3;
+    REIMU_SPRING = 0;
+    REIMU_SUMMER = 1;
+    REIMU_AUTUMN = 2;
+    REIMU_WINTER = 3;
     REIMU = 4;
-    CIRNOSPRING = 5;
-    CIRNOSUMMER = 6;
-    CIRNOAUTUMN = 7;
-    CIRNOWINTER = 8;
+    CIRNO_SPRING = 5;
+    CIRNO_SUMMER = 6;
+    CIRNO_AUTUMN = 7;
+    CIRNO_WINTER = 8;
     CIRNO = 9;
-    AYASPRING = 10;
-    AYASUMMER = 11;
-    AYAAUTUMN = 12;
-    AYAWINTER = 13;
+    AYA_SPRING = 10;
+    AYA_SUMMER = 11;
+    AYA_AUTUMN = 12;
+    AYA_WINTER = 13;
     AYA = 14;
-    MARISASPRING = 15;
-    MARISASUMMER = 16;
-    MARISAAUTUMN = 17;
-    MARISAWINTER = 18;
+    MARISA_SPRING = 15;
+    MARISA_SUMMER = 16;
+    MARISA_AUTUMN = 17;
+    MARISA_WINTER = 18;
     MARISA = 19;
 }
 
