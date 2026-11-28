@@ -9,21 +9,21 @@ enum Shot {
     REIMU_SUMMER = 1;
     REIMU_AUTUMN = 2;
     REIMU_WINTER = 3;
-    REIMU = 4;
-    CIRNO_SPRING = 5;
-    CIRNO_SUMMER = 6;
-    CIRNO_AUTUMN = 7;
-    CIRNO_WINTER = 8;
-    CIRNO = 9;
-    AYA_SPRING = 10;
-    AYA_SUMMER = 11;
-    AYA_AUTUMN = 12;
-    AYA_WINTER = 13;
-    AYA = 14;
-    MARISA_SPRING = 15;
-    MARISA_SUMMER = 16;
-    MARISA_AUTUMN = 17;
-    MARISA_WINTER = 18;
+    CIRNO_SPRING = 4;
+    CIRNO_SUMMER = 5;
+    CIRNO_AUTUMN = 6;
+    CIRNO_WINTER = 7;
+    AYA_SPRING = 8;
+    AYA_SUMMER = 9;
+    AYA_AUTUMN = 10;
+    AYA_WINTER = 11;
+    MARISA_SPRING = 12;
+    MARISA_SUMMER = 13;
+    MARISA_AUTUMN = 14;
+    MARISA_WINTER = 15;
+    REIMU = 16;
+    CIRNO = 17;
+    AYA = 18;
     MARISA = 19;
 }
 
