@@ -1,0 +1,43 @@
+edition = "2023";
+package thrpy.th09;
+
+import "thdef.proto";
+import "google/protobuf/timestamp.proto";
+
+enum Shot {
+    REIMU = 0;
+    MARISA = 1;
+    SAKUYA = 2;
+    YOUMU = 3;
+    REISEN = 4;
+    CIRNO = 5;
+    LYRICA = 6;
+    MYSTIA = 7;
+    TEWI = 8;
+    YUUKA = 9;
+    AYA = 10;
+    MEDICINE = 11;
+    KOMACHI = 12;
+    EIKI = 13;
+    MERLIN = 14;
+    LUNASA = 15;
+}
+
+message ReplayData {
+    thdef.GameId game = 1;
+    uint32 version = 2;
+    Shot shot = 3;
+    thdef.Difficulty difficulty = 4;
+    uint64 score = 5;
+    google.protobuf.Timestamp timestamp = 6;
+    string name = 7;
+    repeated StageData stages = 100;
+}
+
+message StageData {
+    thdef.Stage stage = 1;
+    uint64 score = 2;
+    uint32 lives = 3;
+    Shot p2_shot = 4;
+    uint64 p2_score = 5;
+}

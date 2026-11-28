@@ -4,6 +4,7 @@ package thrpy;
 import "th06.proto";
 import "th07.proto";
 import "th08.proto";
+import "th09.proto";
 import "th10.proto";
 import "th11.proto";
 import "th12.proto";
@@ -21,16 +22,17 @@ message ParseResult {
         thrpy.th06.ReplayData result06 = 101;
         thrpy.th07.ReplayData result07 = 102;
         thrpy.th08.ReplayData result08 = 103;
-        thrpy.th10.ReplayData result10 = 104;
-        thrpy.th11.ReplayData result11 = 105;
-        thrpy.th12.ReplayData result12 = 106;
-        thrpy.th128.ReplayData result128 = 107;
-        thrpy.th13.ReplayData result13 = 108;
-        thrpy.th14.ReplayData result14 = 109;
-        thrpy.th15.ReplayData result15 = 110;
-        thrpy.th16.ReplayData result16 = 111;
-        thrpy.th17.ReplayData result17 = 112;
-        thrpy.th18.ReplayData result18 = 113;
-        thrpy.th20.ReplayData result20 = 114;
+        thrpy.th09.ReplayData result08 = 104;
+        thrpy.th10.ReplayData result10 = 105;
+        thrpy.th11.ReplayData result11 = 106;
+        thrpy.th12.ReplayData result12 = 107;
+        thrpy.th128.ReplayData result128 = 108;
+        thrpy.th13.ReplayData result13 = 109;
+        thrpy.th14.ReplayData result14 = 110;
+        thrpy.th15.ReplayData result15 = 111;
+        thrpy.th16.ReplayData result16 = 112;
+        thrpy.th17.ReplayData result17 = 113;
+        thrpy.th18.ReplayData result18 = 114;
+        thrpy.th20.ReplayData result20 = 115;
     }
 }
