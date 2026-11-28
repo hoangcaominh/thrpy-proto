@@ -2,6 +2,7 @@ edition = "2023";
 package thrpy.th07;
 
 import "thdef.proto";
+import "google/protobuf/timestamp.proto";
 
 enum Shot {
     REIMU_A = 0;
@@ -18,7 +19,7 @@ message ReplayData {
     Shot shot = 3;
     thdef.Difficulty difficulty = 4;
     uint64 score = 5;
-    string date = 6;
+    google.protobuf.Timestamp timestamp = 6;
     string name = 7;
     float slowdown = 8;
     repeated StageData stages = 100;
