@@ -5,8 +5,22 @@ import "thdef.proto";
 import "google/protobuf/timestamp.proto";
 
 enum Shot {
-    REIMU = 0;
-    MARISA = 1;
+    REIMU_RED1 = 0;
+    REIMU_RED2 = 1;
+    REIMU_BLUE1 = 2;
+    REIMU_BLUE2 = 3;
+    REIMU_YELLOW1 = 4;
+    REIMU_YELLOW2 = 5;
+    REIMU_GREEN1 = 6;
+    REIMU_GREEN2 = 7;
+    MARISA_RED1 = 8;
+    MARISA_RED2 = 9;
+    MARISA_BLUE1 = 10;
+    MARISA_BLUE2 = 11;
+    MARISA_YELLOW1 = 12;
+    MARISA_YELLOW2 = 13;
+    MARISA_GREEN1 = 14;
+    MARISA_GREEN2 = 15;
 }
 
 enum Stone {
