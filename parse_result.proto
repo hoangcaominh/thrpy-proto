@@ -22,7 +22,7 @@ message ParseResult {
         thrpy.th06.ReplayData result06 = 101;
         thrpy.th07.ReplayData result07 = 102;
         thrpy.th08.ReplayData result08 = 103;
-        thrpy.th09.ReplayData result08 = 104;
+        thrpy.th09.ReplayData result09 = 104;
         thrpy.th10.ReplayData result10 = 105;
         thrpy.th11.ReplayData result11 = 106;
         thrpy.th12.ReplayData result12 = 107;
