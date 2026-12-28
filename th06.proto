@@ -5,10 +5,19 @@ import "thdef.proto";
 import "google/protobuf/timestamp.proto";
 
 enum Edition {
-    EDITION_UNDEFINED = 0;
+    EDITION_UNKNOWN = 0;
     EDITION_ORIGINAL = 1;
     EDITION_CLASSIC = 2;
     EDITION_NEW_CLASSIC = 3;
+}
+
+enum Version {
+    VER_UNKNOWN = 0;
+    VER_102;
+    VER_103;
+    VER_107;
+    VER_108;
+    VER_109;
 }
 
 enum Shot {
@@ -35,7 +44,7 @@ message ReplayData {
     float slowdown = 8;
     Mode mode = 9;
     uint32 spell_card_id = 10;
-    uint32 version = 11;
+    Version version = 11;
     repeated StageData stages = 100;
 }
 
