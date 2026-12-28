@@ -11,13 +11,14 @@ enum Edition {
     EDITION_NEW_CLASSIC = 3;
 }
 
+// The internal version of NC is a mess, better not use it
 enum Version {
     VER_UNKNOWN = 0;
-    VER_102;
-    VER_103;
-    VER_107;
-    VER_108;
-    VER_109;
+    VER_102 = 1;
+    VER_103 = 2;
+    VER_107 = 3;
+    VER_108 = 4;
+    VER_109 = 5;
 }
 
 enum Shot {
